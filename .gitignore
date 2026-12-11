@@ -1,0 +1,15 @@
+# Build artifacts
+*.o
+*.d
+*.a
+*.so
+*.ko
+*.mod
+*.mod.c
+*.order
+*.symvers
+.*.cmd
+.tmp_versions/
+.repair-order-mode
+__pycache__/
+*.pyc
